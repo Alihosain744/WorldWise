@@ -49,7 +49,7 @@ intuitive world map, you can log every places you 've visited. from major cities
 
 # gitHub repo link
 
-https://github.com/Alihosain744/React-quiz.git
+https://github.com/Alihosain744/WorldWise.git
 
 # Timeline
 
