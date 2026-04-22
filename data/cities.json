@@ -3,7 +3,7 @@
     {
       "cityName": "Lisbon",
       "country": "Portugal",
-      "emoji": "PT",
+      "emoji": "https://flagcdn.com/pt.svg",
       "date": "2027-10-31T15:59:59.138Z",
       "notes": "My favorite city so far!",
       "position": {
@@ -15,7 +15,7 @@
     {
       "cityName": "Madrid",
       "country": "Spain",
-      "emoji": "🇪🇸",
+      "emoji": "https://flagcdn.com/es.svg",
       "date": "2027-07-15T08:22:53.976Z",
       "notes": "",
       "position": {
@@ -27,7 +27,7 @@
     {
       "cityName": "Berlin",
       "country": "Germany",
-      "emoji": "🇩🇪",
+      "emoji": "https://flagcdn.com/de.svg",
       "date": "2027-02-12T09:24:11.863Z",
       "notes": "Amazing 😃",
       "position": {
@@ -35,6 +35,54 @@
         "lng": 13.376933665713324
       },
       "id": 98443197
+    },
+    {
+      "cityName": "Bogazliyan",
+      "country": "Turkiye",
+      "date": "2026-04-20T04:58:54.623Z",
+      "notes": "",
+      "emoji": "https://flagcdn.com/tr.svg",
+      "position": {
+        "lat": "39.206718844918505",
+        "lng": "35.23315429687501"
+      },
+      "id": 98443205
+    },
+    {
+      "cityName": "England",
+      "country": "United Kingdom of Great Britain and Northern Ireland (the)",
+      "date": "2026-04-20T05:36:11.455Z",
+      "notes": "",
+      "emoji": "https://flagcdn.com/gb.svg",
+      "position": {
+        "lat": "51.56341232867588",
+        "lng": "1.4501953125000002"
+      },
+      "id": 98443207
+    },
+    {
+      "cityName": "Qarghah’i",
+      "country": "Afghanistan",
+      "date": "2026-04-22T04:48:23.554Z",
+      "notes": "Go to picnic for swimming",
+      "emoji": "https://flagcdn.com/af.svg",
+      "position": {
+        "lat": "34.542762387234845",
+        "lng": "69.85107421875001"
+      },
+      "id": 98443209
+    },
+    {
+      "cityName": "Borris in Ossory",
+      "country": "Ireland",
+      "date": "2025-10-28T04:58:51.000Z",
+      "notes": "My favorite country I have ever traveled",
+      "emoji": "https://flagcdn.com/ie.svg",
+      "position": {
+        "lat": "52.82932091031373",
+        "lng": "-7.558593750000001"
+      },
+      "id": 98443210
     }
   ]
 }

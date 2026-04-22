@@ -1,4 +1,9 @@
+import { useParams, useSearchParams } from "react-router-dom";
 import styles from "./City.module.css";
+import { useCities } from "../Contexts/CitiesContext";
+import { useEffect } from "react";
+import Spinner from "./Spinner";
+import BackButton from "./BackButton";
 
 const formatDate = (date) =>
   new Intl.DateTimeFormat("en", {
@@ -9,22 +14,41 @@ const formatDate = (date) =>
   }).format(new Date(date));
 
 function City() {
-  // TEMP DATA
-  const currentCity = {
-    cityName: "Lisbon",
-    emoji: "🇵🇹",
-    date: "2027-10-31T15:59:59.138Z",
-    notes: "My favorite city so far!",
-  };
+  /*
+  this custom hook is used to consume the already passed parameters 
+  */
+  const { id } = useParams();
+
+  const { getCity, currentCity, isLoading } = useCities();
+
+  useEffect(
+    function () {
+      getCity(id);
+    },
+    [id]
+  );
 
   const { cityName, emoji, date, notes } = currentCity;
 
+  // return (
+  //   <>
+  //     <h1>City {id}</h1>;
+  //     <h1>
+  //       Position: {lat}, {lng}
+  //     </h1>
+  //     <button onClick={() => setSearchParams({ lat: 23, lng: 50 })}>
+  //       update pos
+  //     </button>
+  //   </>
+  // );
+
+  if (isLoading) return <Spinner />;
   return (
     <div className={styles.city}>
       <div className={styles.row}>
         <h6>City name</h6>
         <h3>
-          <span>{emoji}</span> {cityName}
+          <img src={emoji} className={styles.emoji} /> {cityName}
         </h3>
       </div>
 
@@ -52,7 +76,7 @@ function City() {
       </div>
 
       <div>
-        <ButtonBack />
+        <BackButton />
       </div>
     </div>
   );

@@ -14,9 +14,10 @@ export default function Product() {
             Just $9/month.
           </h2>
           <p>
-            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Vitae vel
-            labore mollitia iusto. Recusandae quos provident, laboriosam fugit
-            voluptatem iste.
+            Whether you're a seasoned traveler or just getting started. our app
+            makes it easy to log and share every destination you 've visited.
+            With a range of features designed to help you track your adventures
+            and discover new places there is a plan for every explorer.
           </p>
         </div>
         <img src="img-2.jpg" alt="overview of a large city with skyscrapers" />

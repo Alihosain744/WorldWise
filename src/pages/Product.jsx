@@ -13,15 +13,15 @@ export default function Product() {
         <div>
           <h2>About WorldWide.</h2>
           <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo est
-            dicta illum vero culpa cum quaerat architecto sapiente eius non
-            soluta, molestiae nihil laborum, placeat debitis, laboriosam at fuga
-            perspiciatis?
+            Travel isn't just about destinations, it's about the stories,
+            memories, and experiences you collect along the way. Our app is
+            designedto help you capture every step of your journey and turn your
+            travels into a visual story.
           </p>
           <p>
-            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Corporis
-            doloribus libero sunt expedita ratione iusto, magni, id sapiente
-            sequi officiis et.
+            With intuitive world map, you can log every places you 've visited.
+            from major cities to hidden gems. Add notes to each location,
+            creating a digital passport that grows with every trip
           </p>
         </div>
       </section>
